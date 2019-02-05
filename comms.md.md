@@ -10,7 +10,7 @@ In addition to the default Evennia comms commands, the following are specific to
 ```
 
 * Channel communications are colored, based on the user's `@color` and `@cname` attributes.
-   * At present there is no means for a non-admin to change these attributes. See [#5](#5).
+   * At present there is no means for a non-admin to change these attributes. See [#5](/issues/5).
 
 * There are a number of pose and similar actions a player can take in a channel, as illustrated below:
 
